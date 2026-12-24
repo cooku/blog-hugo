@@ -1,4 +1,4 @@
 baseURL = 'https://cooku.net/'
-languageCode = 'zh-cn'
+locale = 'zh-cn'
 title = 'cooku'
 theme = 'not-much'
