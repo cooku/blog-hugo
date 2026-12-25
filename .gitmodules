@@ -1,3 +1,9 @@
 [submodule "themes/not-much"]
 	path = themes/not-much
 	url = https://github.com/imgios/not-much
+[submodule "themes/freshpink"]
+	path = themes/freshpink
+	url = https://github.com/elecbrandy/freshpink
+[submodule "themes/terminal"]
+	path = themes/terminal
+	url = https://github.com/panr/hugo-theme-terminal

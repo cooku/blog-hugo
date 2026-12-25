@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Categories on no title text</title>
+		<link>http://localhost:1313/categories/</link>
+		<description>Recent content in Categories on no title text</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+			<copyright>© {year} cooku</copyright>
+		
+		
+			<lastBuildDate>Mon, 22 Jan 2024 13:09:23 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Weibo</title>
+				<link>http://localhost:1313/categories/weibo/</link>
+				<pubDate>Mon, 22 Jan 2024 13:09:23 +0000</pubDate>
+				<guid>http://localhost:1313/categories/weibo/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Text</title>
+				<link>http://localhost:1313/categories/text/</link>
+				<pubDate>Sun, 31 Dec 2023 14:56:31 +0000</pubDate>
+				<guid>http://localhost:1313/categories/text/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Twitter</title>
+				<link>http://localhost:1313/categories/twitter/</link>
+				<pubDate>Wed, 18 Dec 2019 14:04:34 +0000</pubDate>
+				<guid>http://localhost:1313/categories/twitter/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
