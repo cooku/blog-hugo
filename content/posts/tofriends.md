@@ -1,10 +1,10 @@
----
+﻿---
 _edit_last: "2"
 _wp_old_slug: mymother
 author: cooku
 tags:
   - text
-date: "2023-04-24T13:33:36+00:00"
+date: "2023-04-24T21:33:36+08:00"
 guid: http://cooku.net/?p=436
 parent_post_id: null
 post_id: "436"

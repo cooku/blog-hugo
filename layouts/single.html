@@ -17,13 +17,13 @@
               <time datetime="{{ $dateMachine }}">{{ .Date | time.Format "2006-01-02 15:04:05" }}</time>
             </li>
             {{ $lastModMachine := .Lastmod | time.Format "2006-01-02T15:04:05-07:00" }}
-            {{/*
             {{ if and (isset .Params "lastmod") (ne $lastModMachine $dateMachine) }}
             {{ $lastModHuman := .Lastmod | time.Format ":date_long" }}
             <li class="breadcrumb-item small">
               {{ T "updated" }}: <time datetime="{{ $lastModMachine }}">{{ $lastModHuman }} {{ .Lastmod | time.Format "15:04:05" }}</time>
             </li>
             {{ end }}
+            {{/*
             <li class="breadcrumb-item small">
               {{ T "readingTime" (dict "Count" .ReadingTime) }}
             </li>

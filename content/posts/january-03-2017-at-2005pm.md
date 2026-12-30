@@ -1,10 +1,10 @@
----
+﻿---
 _edit_last: "2"
 _oembed_28cf867dba00af3350e0387822b037d6: '{{unknown}}'
 author: cooku
 tags:
   - twitter
-date: "2017-01-06T14:40:54+00:00"
+date: "2017-01-06T22:40:54+08:00"
 guid: http://cooku.net/?p=38
 parent_post_id: null
 post_id: "38"

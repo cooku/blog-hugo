@@ -1,9 +1,9 @@
----
+﻿---
 _edit_last: "2"
 author: cooku
 tags:
   - weibo
-date: "2024-01-22T13:09:23+00:00"
+date: "2024-01-22T21:09:23+08:00"
 guid: https://cooku.net/?p=482
 parent_post_id: null
 post_id: "482"
@@ -15,4 +15,4 @@ url: /2024/01/22/january-22-2024-at-2109pm/
 
 {{< figure src="https://wx2.sinaimg.cn/large/61fe439cly8hm2pmbzgu0j20u022814f.jpg" alt="" caption="" >}}
 
-[link](https://weibo.com/u/1644053404)
+[link](https://weibo.com/1644053404/ND3HKB3RD)

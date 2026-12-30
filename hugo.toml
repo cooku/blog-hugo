@@ -1,4 +1,5 @@
 baseURL = 'https://cooku.net/'
+timeZone = 'Asia/Shanghai'
 locale = 'zh-cn'
 title = 'no title text'
 theme = 'not-much'
