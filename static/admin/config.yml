@@ -4,6 +4,9 @@ backend:
   name: github
   repo: cooku/blog-hugo
   branch: main
+  # 如果使用自建 OAuth 代理（如 Cloudflare Worker），按实际填写：
+  # base_url: https://你的-oauth-worker域名
+  # auth_endpoint: auth
 
 media_folder: "static/images/uploads"
 public_folder: "/images/uploads"
@@ -20,5 +23,3 @@ collections:
       - { label: "草稿", name: "draft", widget: "boolean", default: false }
       - { label: "标签", name: "tags", widget: "list", required: false }
       - { label: "正文", name: "body", widget: "markdown" }
-
-      
