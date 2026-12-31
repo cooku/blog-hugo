@@ -19,6 +19,7 @@ collections:
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     fields:
       - { label: "标题", name: "title", widget: "string" }
+      - { label: "自定义网址", name: "slug", widget: "string", required: false }
       - { label: "发布时间", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: "HH:mm:ss", format: "YYYY-MM-DDTHH:mm:ssZ", picker_utc: false }
       - { label: "草稿", name: "draft", widget: "boolean", default: false }
       - { label: "标签", name: "tags", widget: "list", required: false }
