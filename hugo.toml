@@ -11,6 +11,7 @@ copyright = "© {year} cooku"
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+      hardWraps = true
 
 [params]
 theme = "dark"
